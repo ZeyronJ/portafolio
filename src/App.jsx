@@ -7,12 +7,14 @@ import Contact from './components/Contact';
 function App() {
   return (
     <>
-      <Header />
-      <main>
-        <Hero />
-        <Experience />
-        <Projects />
-      </main>
+      <div className='sheet'>
+        <Header />
+        <main>
+          <Hero />
+          <Experience />
+          <Projects />
+        </main>
+      </div>
       <Contact />
     </>
   );

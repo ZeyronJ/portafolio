@@ -339,17 +339,31 @@ button:focus-visible {
   }
 }
 
-/* Contacto */
+/* Contacto: la página es una hoja que sube y descubre el pie */
+.sheet {
+  position: relative;
+  z-index: 1;
+  background: #fff;
+  border-radius: 0 0 48px 48px;
+  box-shadow: 0 24px 60px rgb(0 0 0 / 0.45);
+}
 .contact {
+  position: sticky;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  min-height: 620px;
+  /* Rellena el hueco detrás de las esquinas redondeadas de la hoja */
+  box-shadow: 0 -48px #14141a;
   background: var(--ink);
   color: #fff;
 }
 .contact-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 420px);
-  gap: 40px 64px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 360px);
+  gap: 40px 56px;
   align-items: center;
-  padding-block: 80px 64px;
+  padding-block: 64px;
 }
 .contact-grid > img {
   width: 100%;
@@ -365,9 +379,9 @@ button:focus-visible {
   gap: 24px;
 }
 .contact h2 {
-  font-size: clamp(46px, 5.6vw, 76px);
-  line-height: 1;
-  letter-spacing: -0.05em;
+  font-size: min(14vw, clamp(56px, 8.8vw, 116px));
+  line-height: 0.95;
+  letter-spacing: -0.06em;
 }
 .contact-mail,
 .contact-degree a {
@@ -480,7 +494,10 @@ button:focus-visible {
     grid-template-columns: minmax(0, 1fr);
   }
   .contact-grid > img {
-    display: none;
+    order: -1;
+    width: 96px;
+    object-position: 50% 25%;
+    border-radius: 50%;
   }
 }
 @media (max-width: 699px) {
@@ -665,12 +682,19 @@ button:focus-visible {
   .project-cover {
     margin-left: 22px;
   }
+  .sheet {
+    border-radius: 0 0 32px 32px;
+  }
+  .contact {
+    min-height: 540px;
+  }
   .contact-grid {
-    padding: 56px 20px 40px;
+    gap: 18px;
+    padding: 40px 20px 28px;
   }
   .contact-text {
     align-items: stretch;
-    gap: 22px;
+    gap: 16px;
   }
   .contact-actions {
     display: grid;

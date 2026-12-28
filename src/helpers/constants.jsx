@@ -519,6 +519,7 @@ export const covers = [
 ];
 
 export const contact = {
+  whatsapp: 'https://wa.me/56973727016',
   email: 'javiermamani91@gmail.com',
   linkedin: 'https://www.linkedin.com/in/javier-mamani-lovera/',
   github: 'https://github.com/ZeyronJ',
